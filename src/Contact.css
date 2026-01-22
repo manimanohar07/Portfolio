@@ -1,0 +1,106 @@
+.Contact {
+  background-color: #ffffff;          /* clean white background */
+  color: #001f3f;                     /* dark navy text */
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Heading */
+.Contact h2 {
+  display: table;
+  margin: 0 auto 40px;
+  text-transform: uppercase;
+  font-size: 36px;
+  border-bottom: 4px solid;
+  border-image: linear-gradient(to right, #001f3f, #00aaff) 1;
+  padding-bottom: 6px;
+}
+
+/* Contact items layout */
+.Contact {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+/* Each contact row */
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 14px 18px;
+  margin-bottom: 15px;
+  background-color: #f5f9ff;           /* soft light blue */
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* Hover effect */
+.contact-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 18px rgba(0,0,0,0.12);
+}
+
+/* Icons */
+.contact-item svg {
+  font-size: 22px;
+  color: #001f3f;
+  flex-shrink: 0;
+}
+
+/* Text & links */
+.contact-item a,
+.contact-item span {
+  font-size: 16px;
+  color: #001f3f;
+  text-decoration: none;
+  word-break: break-word;
+}
+
+/* Link hover */
+.contact-item a:hover {
+  color: #00aaff;
+  text-decoration: underline;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+/* Tablets */
+@media (max-width: 768px) {
+  .Contact h2 {
+    font-size: 28px;
+  }
+
+  .contact-item {
+    padding: 12px 15px;
+  }
+
+  .contact-item a,
+  .contact-item span {
+    font-size: 15px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .Contact {
+    padding: 40px 15px;
+  }
+
+  .Contact h2 {
+    font-size: 24px;
+  }
+
+  .contact-item {
+    gap: 12px;
+  }
+
+  .contact-item svg {
+    font-size: 20px;
+  }
+
+  .contact-item a,
+  .contact-item span {
+    font-size: 14px;
+  }
+}

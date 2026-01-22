@@ -1,0 +1,114 @@
+/* -------- About Section Background -------- */
+.About {
+  background-color: #ffffff; /* DIFFERENT from Home */
+  padding: 120px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 80px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* -------- About Card Layout -------- */
+.About {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 70px;
+
+  max-width: 2000px;
+  margin: 0 auto;
+}
+
+
+/* -------- Photo Box -------- */
+.About-photo {
+  width: 260px;
+  height: 320px;
+  border-radius: 8px; /* UNIQUE shape */
+  overflow: hidden;
+  background-color: #e5e7eb;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
+}
+
+.About-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+/* -------- Text Content -------- */
+
+.About-text {
+  max-width: 700px;
+}
+
+
+.About-text h1 {
+  text-align: right;
+  font-size: 1.8rem;
+  color: #111827;
+  margin-bottom: 4px;
+  display: inline-block;
+  text-transform: uppercase; /* makes letters capital automatically */
+  letter-spacing: 1px;       /* optional: gives breathing room */
+}
+
+span{
+  text-align: right;
+  display: block;
+  height: 4px;
+  width: 230px;
+  background: linear-gradient(to right, #001f3f, #00aaff);
+}
+.underline{
+  
+  background-color: linear-gradient(to right, #001f3f, #00aaff) 1;
+  text-align: right;
+}
+
+.About-text h2 {
+  font-size: 1.3rem;
+  color: #2563eb;
+  margin-bottom: 20px;
+}
+
+.About-text p {
+  font-size: 1rem;
+  line-height: 1.8;
+  color: #232932;
+  margin-bottom: 16px;
+}
+
+/*--------Animation------------*/
+
+.underline{
+  transition: width 0.6s ease-out;
+  animation: lineGrow 0.6s ease-out forwards;
+}
+
+/* -------- Responsive Design -------- */
+
+@media (max-width: 992px) {
+  .About {
+    flex-direction: column;
+    text-align: center;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 576px) {
+  .About-photo {
+    width: 200px;
+    height: 240px;
+  }
+
+  .About-text p {
+    font-size: 0.95rem;
+  }
+}
+
+

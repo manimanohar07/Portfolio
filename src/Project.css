@@ -1,0 +1,172 @@
+.Project {
+  background-color: #f5f5f5; /* Light gray background */
+  color: #001f3f;            /* Dark navy text */
+  padding: 50px 20px;
+  font-family: Arial, sans-serif;
+}
+
+.Project h2 {
+  
+  text-align: left;
+  text-transform: uppercase;
+  font-size: 36px;
+  margin-bottom: 40px;
+  display: inline-block;
+  border-bottom: 4px solid;
+  border-image: linear-gradient(to right, #001f3f, #00aaff) 1;
+  padding-bottom: 5px;
+  margin-left: 7%;
+}
+
+.Project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.Project-card {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.Project-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.Project-card h3 {
+  font-size: 22px;
+  margin-bottom: 10px;
+  color: #001f3f;
+}
+
+.Project-card p {
+  font-size: 16px;
+  margin-bottom: 15px;
+  color: #333333;
+}
+
+.Project-card .tech span {
+  all: unset;               /* remove all inherited styles */
+  display: inline-block;    /* pill style */
+  background-color: #001f3f;
+  color: #ffffff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  text-align: center;
+  cursor: default;
+}
+
+.Project-card .tech {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 15px;
+}
+
+
+/* Optional: subtle hover effect */
+.Project-card .tech span:hover {
+  background-color: #00aaff;
+  transform: scale(1.05);
+}
+
+
+.Project-card .links {
+  margin-top: auto;
+  display: flex;
+  gap: 10px;
+}
+
+.Project-card .links a {
+  text-decoration: none;
+  background-color: #00aaff;
+  color: #ffffff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background-color 0.3s ease;
+}
+
+.Project-card .links a:hover {
+  background-color: #0077cc;
+}
+
+/*more projects button below grid */
+.more-button {
+  text-align: center;
+  margin: 40px auto 0;
+}
+
+.more-button button {
+  background-color: #001f3f;
+  color: #ffffff;
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.more-button button:hover {
+  background-color: #00aaff;
+}
+
+/* ---------------- RESPONSIVE STYLES ---------------- */
+@media (max-width: 768px) {
+  .Project h2 {
+    font-size: 28px;
+  }
+
+  .Project-card h3 {
+    font-size: 20px;
+  }
+
+  .Project-card p {
+    font-size: 14px;
+  }
+
+  .Project-card .links a {
+    font-size: 13px;
+    padding: 6px 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .Project {
+    padding: 30px 15px;
+  }
+
+  .Project h2 {
+    font-size: 24px;
+  }
+
+  .Project-card h3 {
+    font-size: 18px;
+  }
+
+  .Project-card p {
+    font-size: 13px;
+  }
+
+  .Project-card .tech span {
+    font-size: 11px;
+    padding: 3px 6px;
+  }
+
+  .Project-card .links a {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+}
